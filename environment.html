@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>环境设计 · Yuqing Xia</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="ip.css">
+  <link rel="stylesheet" href="environment.css">
+  <script src="environment-data.js" defer></script>
+  <script src="environment.js" defer></script>
+</head>
+<body>
+  <header class="ip-nav">
+    <a class="wordmark" href="index.html">Yuqing Xia.</a>
+    <a id="back" href="index.html#design">返回设计作品</a>
+    <button class="language-button" id="environment-language" type="button">EN / 中</button>
+  </header>
+  <main class="ip-main">
+    <h1 id="environment-heading">环境设计</h1>
+    <p class="ip-intro" id="environment-intro">景观规划、乡村更新与公共空间设计作品。</p>
+    <div id="environment-grid"></div>
+  </main>
+  <dialog id="ip-detail" aria-labelledby="ip-title">
+    <div class="ip-toolbar">
+      <h2 id="ip-title"></h2>
+      <button id="ip-version" type="button" hidden></button>
+      <button id="ip-close" type="button">×</button>
+    </div>
+    <p id="ip-version-note"></p>
+    <div id="ip-boards"></div>
+  </dialog>
+</body>
+</html>

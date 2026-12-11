@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500">
+<defs>
+  <filter id="feather" x="-15%" y="-15%" width="130%" height="130%"><feGaussianBlur stdDeviation="7"/></filter>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.67" stop-color="white"/><stop offset="0.79" stop-color="white" stop-opacity=".9"/><stop offset="0.9" stop-color="white" stop-opacity=".35"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <mask id="bottom"><rect width="1000" height="1500" fill="url(#fade)"/></mask>
+</defs>
+<path fill="white" fill-rule="evenodd" filter="url(#feather)" mask="url(#bottom)" d="M230 1500 C260 1430 282 1370 278 1300 C265 1210 274 1120 282 1030 C290 968 303 920 299 871 C280 830 304 753 324 693 C338 633 378 580 393 519 C410 470 405 429 438 391 C467 357 509 331 549 329 C610 321 684 346 722 391 C750 421 766 458 775 484 L785 479 C805 473 807 459 824 465 C849 471 865 483 878 503 C886 524 880 551 873 578 C857 633 865 697 873 751 C884 817 903 887 916 951 C926 1007 923 1070 907 1104 C894 1132 866 1146 844 1144 C845 1240 841 1360 835 1500 Z M789 527 C800 523 816 531 825 544 L817 576 L799 590 L791 564 Z"/>
+</svg>

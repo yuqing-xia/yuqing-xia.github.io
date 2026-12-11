@@ -1,0 +1,108 @@
+
+/* Desktop folders for the two sets of homepage cards. */
+#academic-cards, #category-cards {
+  padding-top: 21px;
+  row-gap: 48px;
+}
+
+.folder-card.glass-card {
+  --folder-edge: #fff;
+  --folder-front: linear-gradient(122deg, #f3f7fc 0%, #e0e8f4 60%, #eef4fb 100%);
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.folder-card.glass-card::after {
+  content: none;
+}
+
+/* The rear flap sits behind both the papers and the front cover. */
+.folder-back {
+  position: absolute;
+  z-index: 0;
+  inset: -5px 0 0;
+  border: 1px solid var(--folder-edge);
+  border-radius: 0 20px 20px 20px;
+  background: linear-gradient(145deg, #e6eef9, #b9c9de);
+  pointer-events: none;
+}
+
+.folder-back::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  bottom: calc(100% - 1px);
+  width: 40%;
+  height: 23px;
+  border: 1px solid var(--folder-edge);
+  border-bottom: 0;
+  border-radius: 13px 15px 0 0;
+  background: #e6eef9;
+}
+
+.folder-card.glass-card .card-button {
+  position: relative;
+  z-index: 2;
+  min-height: inherit;
+  border: 1px solid var(--folder-edge);
+  border-radius: 12px 19px 19px 19px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--folder-front);
+  box-shadow: inset 0 1px 3px #fff9, 0 10px 24px #526b8b14;
+  transition: box-shadow .4s ease;
+}
+
+.folder-card:is(:hover, :focus-within) .card-button {
+  box-shadow: inset 0 1px 3px #fff9, 0 14px 28px #526b8b38;
+}
+
+.folder-card .card-button:focus-visible {
+  outline: 2px solid #536e90;
+  outline-offset: 3px;
+}
+
+.folder-papers {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.folder-papers i {
+  position: absolute;
+  top: 16px;
+  left: 65%;
+  width: min(42%, 174px);
+  height: 90px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  opacity: 0;
+  background: linear-gradient(150deg, #fff, #edf2fb);
+  box-shadow: 0 5px 11px #4c678633;
+  transform: translateX(-50%);
+  transition: transform .48s cubic-bezier(.22,.75,.22,1), opacity .24s ease;
+}
+
+/* Keep the pages parallel, with just a few pixels between their top edges. */
+.folder-papers i:nth-child(1) { --lift: -43px; }
+.folder-papers i:nth-child(2) { --lift: -37px; }
+.folder-papers i:nth-child(3) { --lift: -31px; }
+.folder-papers i:nth-child(4) { --lift: -25px; }
+
+@media (hover: hover) {
+  .folder-card:hover .folder-papers i {
+    opacity: 1;
+    transform: translate(-50%, var(--lift));
+  }
+}
+
+.folder-card:has(.card-button:focus-visible) .folder-papers i {
+  opacity: 1;
+  transform: translate(-50%, var(--lift));
+}
+

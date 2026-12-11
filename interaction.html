@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交互设计 · Yuqing Xia</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="interaction.css">
+<script src="interaction.js" defer></script>
+</head>
+<body>
+<header><nav><a href="index.html">Yuqing Xia</a><a href="index.html#design" id="back" data-en="Back to design work">返回设计作品</a><button type="button" id="language">EN / 中</button></nav></header>
+<main>
+<h1 data-en="Interaction Design">交互设计</h1>
+<a class="project" href="#echoscript">
+  <img src="assets/echoscript/cover.png" width="1672" height="941" alt="">
+  <div><h2>EchoScript · 回卷</h2><p data-en="A tangible installation for simulated Dunhuang manuscript restoration.">敦煌经书数字修复交互体验装置</p><span data-en="View project">查看项目</span></div>
+</a>
+<a class="project" href="#breathing-paper-field">
+  <img src="assets/paper-field/cover.jpg" width="1400" height="814" alt="" loading="lazy">
+  <div>
+    <h2>Breathing Paper Field</h2>
+    <p data-en="A multisensory paper-cut installation and gesture-based web experience.">剪纸光影森林 · 多感官交互装置与手势网页</p>
+    <span data-en="View project">查看项目</span>
+  </div>
+</a>
+<article id="echoscript">
+  <section class="lead">
+    <h2>EchoScript · 回卷</h2>
+    <p data-en="In this team project, visitors handle four colored tokens to simulate restoring a damaged Dunhuang manuscript. A camera reads each token and triggers a corresponding restoration animation. The order of the actions determines the feedback.">在这个团队项目中，观众用四枚彩色圆片模拟修复受损的敦煌经书。摄像头识别圆片颜色，触发对应的修复动画，系统根据操作顺序给出反馈。</p>
+  </section>
+  <section>
+    <h2 data-en="Interaction demo">交互演示</h2>
+    <video src="assets/echoscript/interaction.mp4" poster="assets/echoscript/cover.png" controls playsinline preload="none" aria-labelledby="demo-label"></video>
+    <p id="demo-label" data-en="Original interaction demonstration">项目原始交互演示</p>
+  </section>
+  <section>
+    <h2 data-en="From a physical token to on-screen feedback">从实体圆片到屏幕反馈</h2>
+    <ol class="steps">
+      <li><span class="dot red"></span><span data-en="Clean damaged areas">病害清理</span></li>
+      <li><span class="dot yellow"></span><span data-en="Treat insect eggs">灭卵阻断</span></li>
+      <li><span class="dot green"></span><span data-en="Fill losses with pulp">纸浆补配</span></li>
+      <li><span class="dot blue"></span><span data-en="Match tones">色调协调</span></li>
+    </ol>
+    <p data-en="The installation records the sequence and presents a success or retry outcome. The simulation makes the consequences of changing or skipping a step visible.">装置记录操作顺序，并显示修复成功或提示重试。改变顺序或遗漏步骤时，观众可以看到不同的模拟结果。</p>
+    <a class="resource" href="assets/echoscript/flow.pdf" target="_blank" rel="noopener" data-en="Open the interaction flow PDF">查看交互流程 PDF</a>
+  </section>
+  <section>
+    <h2 data-en="At the exhibition">展览现场</h2>
+    <img class="site-photo" src="assets/echoscript/exhibition.webp" alt="展览现场的显示屏、笔记本电脑和彩色圆片" width="1100" height="720" loading="lazy">
+    <p data-en="The exhibition setup brought together the physical tokens, restoration interface and project posters. The team collected feedback through questionnaires and interviews.">现场用实体圆片、修复界面和海报呈现作品。团队通过问卷和访谈收集体验反馈。</p>
+    <div class="exhibition-gallery">
+      <figure>
+        <a href="assets/echoscript/exhibition-dual-screen.jpg" target="_blank" rel="noopener" aria-labelledby="photo-dual-screen">
+          <img src="assets/echoscript/exhibition-dual-screen.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="photo-dual-screen" data-en="Dual-screen demo and interaction props">双屏演示与交互道具</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/echoscript/exhibition-materials.jpg" target="_blank" rel="noopener" aria-labelledby="photo-materials">
+          <img src="assets/echoscript/exhibition-materials.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="photo-materials" data-en="Exhibition materials and visitor survey">展览宣传物料与体验问卷</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/echoscript/exhibition-projection-visitors.jpg" target="_blank" rel="noopener" aria-labelledby="photo-projection-visitors">
+          <img src="assets/echoscript/exhibition-projection-visitors.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="photo-projection-visitors" data-en="Visitors trying the restoration experience in front of the projection">观众在投影前体验经书修复</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/echoscript/exhibition-projection-closeup.jpg" target="_blank" rel="noopener" aria-labelledby="photo-projection-closeup">
+          <img src="assets/echoscript/exhibition-projection-closeup.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="photo-projection-closeup" data-en="A visitor viewing the projection and restoration interface up close">观众近距离观看投影与修复界面</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/echoscript/exhibition-workstation-visitor.jpg" target="_blank" rel="noopener" aria-labelledby="photo-workstation-visitor">
+          <img src="assets/echoscript/exhibition-workstation-visitor.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="photo-workstation-visitor" data-en="A visitor trying the restoration interface at the workstation">观众在操作台体验修复界面</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/echoscript/exhibition-projection-setup.jpg" target="_blank" rel="noopener" aria-labelledby="photo-projection-setup">
+          <img src="assets/echoscript/exhibition-projection-setup.jpg" alt="" width="1440" height="1920" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="photo-projection-setup" data-en="Projection, workstation and manuscript props">投影、操作台与经书道具</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section>
+    <h2 data-en="Design boards">设计展板</h2>
+    <div class="boards">
+      <a href="assets/echoscript/board-1.jpg" target="_blank" rel="noopener"><img src="assets/echoscript/board-1.jpg" alt="" loading="lazy"><span data-en="Project background">项目背景</span></a>
+      <a href="assets/echoscript/board-2.jpg" target="_blank" rel="noopener"><img src="assets/echoscript/board-2.jpg" alt="" loading="lazy"><span data-en="Design strategy and workflow">设计策略与操作流程</span></a>
+      <a href="assets/echoscript/board-3.jpg" target="_blank" rel="noopener"><img src="assets/echoscript/board-3.jpg" alt="" loading="lazy"><span data-en="Recognition and restoration feedback">识别机制与修复反馈</span></a>
+      <a href="assets/echoscript/board-4.jpg" target="_blank" rel="noopener"><img src="assets/echoscript/board-4.jpg" alt="" loading="lazy"><span data-en="Exhibition and communication materials">展览现场与传播材料</span></a>
+    </div>
+  </section>
+  <section>
+    <h2 id="presentation-label" data-en="Project presentation">项目答辩</h2>
+    <video src="assets/echoscript/presentation-web.mp4" poster="assets/echoscript/cover.png" controls playsinline preload="none" aria-labelledby="presentation-label"></video>
+    <a class="resource" href="assets/echoscript/presentation.pdf" target="_blank" rel="noopener" data-en="Open the presentation slides (PDF)">查看答辩幻灯片 PDF</a>
+  </section>
+</article>
+<article id="breathing-paper-field" aria-labelledby="paper-field-title">
+  <section class="lead">
+    <h2 id="paper-field-title">Breathing Paper Field</h2>
+    <p data-en="Suspended paper-cut panels turn a flat craft into a spatial experience. Air moves the panels, and light passes through the cutouts to cast shifting layers of shadow.">作品把平面的剪纸悬挂到空间中，让气流带动纸片，让光穿过镂空纹样，生成不断变化的层叠影子。</p>
+    <img class="site-photo" src="assets/paper-field/cover.jpg" width="1400" height="814" alt="" loading="lazy">
+    <p data-en="Installation concept rendering">装置概念效果图</p>
+  </section>
+  <section>
+    <h2 data-en="Physical prototype and gesture interaction">实体原型与手势交互</h2>
+    <p data-en="Hand-cut samples and a scale model were used to explore how material, airflow, lighting and viewing angle affect the installation. The web experience translates the same idea into gesture-controlled light. A closed fist focuses it and an open palm expands it.">通过手工剪纸样片与小比例模型，比较纸材、气流、照明和观看角度对装置的影响。网页将这套体验转化为手势控光，握拳聚光，张开手掌扩大光束。</p>
+  </section>
+  <section id="paper-field-exhibition">
+    <h2 data-en="At the exhibition">展览现场</h2>
+    <div class="exhibition-gallery paper-field-gallery">
+      <figure>
+        <a href="assets/paper-field/exhibition-overview.jpg" target="_blank" rel="noopener" aria-labelledby="paper-field-photo-overview">
+          <img src="assets/paper-field/exhibition-overview.jpg" alt="" width="1440" height="1920" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="paper-field-photo-overview" data-en="Exhibition setup and paper-cut samples">展位全景与剪纸样片</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/paper-field/exhibition-gesture.jpg" target="_blank" rel="noopener" aria-labelledby="paper-field-photo-gesture">
+          <img src="assets/paper-field/exhibition-gesture.jpg" alt="" width="1279" height="1707" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="paper-field-photo-gesture" data-en="On-site gesture interaction">现场手势交互体验</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/paper-field/exhibition-prototype.jpg" target="_blank" rel="noopener" aria-labelledby="paper-field-photo-prototype">
+          <img src="assets/paper-field/exhibition-prototype.jpg" alt="" width="1440" height="1920" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="paper-field-photo-prototype" data-en="Physical model, design board and interactive website">实体模型、展板与交互网页</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/paper-field/exhibition-model.jpg" target="_blank" rel="noopener" aria-labelledby="paper-field-photo-model">
+          <img src="assets/paper-field/exhibition-model.jpg" alt="" width="1440" height="1920" loading="lazy" decoding="async">
+        </a>
+        <figcaption id="paper-field-photo-model" data-en="Paper-cut forest model detail">剪纸森林模型细节</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section>
+    <h2 data-en="Design board">设计展板</h2>
+    <a class="resource" href="assets/paper-field/board.jpg" target="_blank" rel="noopener" data-en="Open the full design board">查看高清展板</a>
+  </section>
+</article>
+</main>
+</body>
+</html>
+

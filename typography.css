@@ -1,0 +1,82 @@
+/* Cool, refined typography. Local fonts: no third-party requests. */
+@font-face {
+  font-family: 'Noto Serif SC';
+  src: url('assets/fonts/NotoSerifSC-web.ttf') format('truetype');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('assets/fonts/Manrope.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Han Sans SC';
+  src: url('assets/fonts/SourceHanSansSC-Light-web.otf') format('opentype');
+  font-weight: 200 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Han Sans SC';
+  src: url('assets/fonts/SourceHanSansSC-Regular-web.otf') format('opentype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  font-family: 'Manrope', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif;
+}
+.hero h1 {
+  font-style: normal;
+  font-weight: 300;
+  letter-spacing: -.055em;
+  line-height: 1.16;
+}
+html[lang=zh-CN] .hero h1 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 300;
+  letter-spacing: -.025em;
+}
+.wordmark { font-weight: 500; letter-spacing: -.035em; }
+.hero-tagline { font-weight: 400; letter-spacing: -.015em; }
+.hero-description { font-weight: 400; line-height: 1.85; }
+.eyebrow { font-weight: 500; letter-spacing: .18em; }
+.section-heading h2, .about-panel h2, .cv-block h3 {
+  font-weight: 300;
+  letter-spacing: -.035em;
+}
+html[lang=zh-CN] .section-heading h2,
+html[lang=zh-CN] .about-panel h2,
+html[lang=zh-CN] .cv-block h3,
+html[lang=zh-CN] dialog h2 {
+  font-family: 'Noto Serif SC', serif;
+  font-weight: 350;
+  letter-spacing: -.02em;
+}
+.card-heading { font-weight: 500; letter-spacing: -.025em; }
+html[lang=zh-CN] .card-heading { font-weight: 300; letter-spacing: 0; }
+html[lang=zh-CN] .hero-description,
+html[lang=zh-CN] .hero-tagline { font-weight: 300; letter-spacing: .015em; }
+html[lang=zh-CN] .eyebrow { letter-spacing: .1em; }
+.intro-counter { font-weight: 300; font-variant-numeric: tabular-nums; }
+.site-header nav a { font-weight: 500; }
+@media(max-width:760px) {
+  .hero h1 { font-size: clamp(3.3rem, 11.5vw, 5.6rem); }
+  html[lang=zh-CN] .hero h1 { font-size: clamp(3.7rem, 12vw, 5.5rem); }
+}
+
+/* Bold entrance numerals and synchronized name, on every visit. */
+#intro:not([hidden]){display:flex!important}
+#intro .intro-content{width:min(760px,calc(100% - 40px));text-align:center}
+body:is([data-section=research], [data-section=publications]) .papers-entry-number,
+#intro .intro-counter,#intro .intro-name{font-family:'Manrope',Arial,sans-serif;font-weight:800;font-style:normal;color:#485463;letter-spacing:-.055em;line-height:1.15;font-variant-numeric:tabular-nums}
+#intro .intro-counter{font-size:clamp(7rem,20vw,12rem);text-align:center;margin:15px 0 70px}
+#intro .intro-name{font-size:clamp(2.7rem,9vw,6.6rem);min-height:1.2em;margin:0 0 38px;white-space:nowrap}
+#intro .intro-bottom{justify-content:center}
+#intro .intro-curtain{transition:transform 1s cubic-bezier(.76,0,.24,1)!important}
+#intro .intro-content{transition:opacity .3s,transform .5s!important}
+@media(max-width:600px){#intro .intro-counter{margin-bottom:45px}#intro .eyebrow{font-size:.65rem}}

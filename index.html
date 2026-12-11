@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yuqing Xia — an interdisciplinary academic and design portfolio, exploring design, technology and human interaction.">
+  <meta name="theme-color" content="#DCE3EE">
+  <title>Yuqing Xia — Academic & Design Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="folder-cards.css">
+  <script src="content.js" defer></script>
+  <script src="academic-data.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <link rel="stylesheet" href="water-effects.css">
+  <script src="water-effects.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <div class="intro" id="intro" tabindex="-1" hidden role="dialog" aria-modal="true" aria-label="Yuqing Xia — entering portfolio">
+    <div class="intro-curtain"></div>
+    <div class="intro-content">
+      <p class="eyebrow" data-i18n="portfolio">ACADEMIC & DESIGN PORTFOLIO</p>
+      <div class="intro-counter" aria-hidden="true"><span id="counter">1</span></div>
+      <p class="intro-name" id="intro-title" aria-hidden="true">Yuqing Xia</p>
+      <div class="intro-line"><span id="intro-progress"></span></div>
+      <div class="intro-bottom"><span data-i18n="entering">Entering a world of research & design</span></div>
+    </div>
+  </div>
+  <div id="site">
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="wordmark" href="#home">XIA</a>
+        <nav id="navigation" aria-label="Main navigation" data-i18n-aria="mainNav">
+          <a href="#home" data-i18n="home" aria-current="page">Home</a>
+          <a href="publications.html" data-i18n="publications">Publications</a>
+          <a href="research.html" data-i18n="research">Research Projects</a>
+          <a href="#design" data-i18n="design">Design Works</a>
+          <a href="awards.html" data-i18n="awards">Awards</a>
+          <a href="#cv" data-i18n="cv">CV</a>
+          <a href="#about" data-i18n="about">About</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="language-button" id="language" aria-label="切换到中文" title="切换到中文"><span aria-hidden="true">EN</span><span class="language-divider" aria-hidden="true">/</span><span aria-hidden="true">中</span></button>
+          <button class="menu-button" id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu" data-i18n-aria="openMenu"><span></span><span></span></button>
+        </div>
+      </div>
+      <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+    </header>
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-name">
+        <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+        <div class="hero-floor" aria-hidden="true"></div>
+        <div class="hero-inner container">
+          <div class="hero-copy">
+            <p class="eyebrow hero-enter" data-i18n="role">DESIGNER & RESEARCHER</p>
+            <h1 id="hero-name" class="hero-enter" data-i18n="name">Yuqing Xia.</h1>
+            <p class="hero-tagline hero-enter" data-i18n="tagline">Design × Technology × Human Interaction</p>
+            <div class="hairline hero-enter"></div>
+            <p class="hero-description hero-enter" data-i18n="heroDescription">Exploring the space between human experience, intelligent technology and creative practice.</p>
+            <div class="hero-education" id="academic"><div class="education-row hero-enter"><h2 data-i18n="educationSchool1"></h2><p data-i18n="educationMeta1"></p><p data-i18n="educationMajor1"></p></div><div class="education-row hero-enter"><h2 data-i18n="educationSchool2"></h2><p data-i18n="educationMeta2"></p><p data-i18n="educationMajor2"></p></div></div>
+            <ul class="hero-honors" aria-label="Academic honors" data-i18n-aria="honorsLabel">
+              <li class="hero-enter"><span aria-hidden="true">✦</span><span data-i18n="scholarship">Recipient of the 2026 Lanzhou University Special Scholarship</span></li>
+              <li class="hero-enter"><span aria-hidden="true">✦</span><span data-i18n="assessment">Ranked 1st in comprehensive assessment (1/50)</span></li>
+            </ul>
+          </div>
+          <div class="hero-art" id="hero-art" aria-label="Original portrait of Yuqing Xia softly blended into an ice-blue background" data-i18n-aria="artLabel">
+            <div class="art-halo" aria-hidden="true"></div>
+            <div class="portrait-layer" data-depth="5">
+              <div class="portrait-reveal"><img id="portrait" class="portrait" src="assets/portrait-original.jpg" alt="Yuqing Xia, original photograph" data-i18n-alt="portraitAlt" width="1365" height="2048" fetchpriority="high"></div>
+            </div>
+            <div class="art-caption"><span class="caption-line"></span><span data-i18n="artCaption">A dialogue between design & research</span></div>
+          </div>
+        </div>
+        <div class="hero-bottom container"><a class="scroll-cue" href="#academic-profile"><span class="scroll-symbol" aria-hidden="true"></span><span data-i18n="discover">Scroll to discover</span></a><span class="edition" data-i18n="edition">PERSONAL PORTFOLIO · V1.0</span></div>
+      </section>
+      <section class="academic-section container" id="academic-profile" aria-labelledby="academic-heading">
+        <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="academicEyebrow">RESEARCH & EXPLORATION</p><h2 id="academic-heading" data-i18n="academicTitle">Academic profile</h2></div><p data-i18n="academicIntro">The journey, the questions, and the ideas behind the work.</p></div>
+        <div class="academic-grid" id="academic-cards"></div>
+      </section>
+      <section class="design-section container" id="design" aria-labelledby="design-heading">
+        <div class="section-heading reveal"><div><p class="eyebrow" data-i18n="designEyebrow">DESIGN ACROSS DISCIPLINES</p><h2 id="design-heading" data-i18n="designTitle">Design portfolio</h2></div><p data-i18n="designIntro">From interactions to environments. A space for creative practice.</p></div>
+        <div class="category-grid" id="category-cards"></div>
+      </section>
+      <section class="about-section container" id="about" aria-labelledby="about-heading">
+        <div class="about-panel reveal">
+          <div><p class="eyebrow" data-i18n="aboutEyebrow">A CONTINUING EXPLORATION</p><h2 id="about-heading" data-i18n="aboutTitle">Designing connections.</h2><p data-i18n="aboutDescription">From spatial and visual design to human–computer interaction, exploring how design connects people, technology and culture.</p><span class="quiet-label" data-i18n="aboutStatus">Full biography · Coming soon</span></div>
+          <div class="about-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="cv-block" id="cv"><span class="eyebrow" data-i18n="cvEyebrow">CURRICULUM VITAE</span><h3 data-i18n="cvTitle">A closer look.</h3><p data-i18n="cvDescription">The online CV and downloadable documents are being prepared.</p><button class="text-button" data-dialog="cv" data-i18n="cvStatus">CV · Coming soon</button></div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer container"><div><a href="#home" class="wordmark" data-i18n="brand">Yuqing Xia.</a><p data-i18n="footerText">Design, technology & human interaction.</p></div><div class="footer-actions"><a href="#home" data-i18n="backTop">Back to top</a></div></footer>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><div class="dialog-content"><div class="dialog-top"><span class="eyebrow" data-i18n="preview">SECTION PREVIEW</span><button id="dialog-close" class="close-button" aria-label="Close" data-i18n-aria="close">×</button></div><div class="dialog-orbit" aria-hidden="true"></div><h2 id="dialog-title"></h2><div id="dialog-description"></div><p class="dialog-status" id="dialog-status" data-i18n="dialogStatus">This section is not published yet.</p><div class="dialog-actions"><button id="dialog-return" class="button button-primary" data-i18n="continue">Continue exploring</button><button class="language-button" id="dialog-language" aria-label="切换到中文">EN / 中</button></div></div></dialog>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript-notice">JavaScript is needed for language switching and animations. 请启用 JavaScript 体验语言切换及动画。</p></noscript>
+</body>
+</html>
