@@ -1429,3 +1429,12 @@ dialog.academic-detail{width:min(900px,94vw);max-width:94vw;max-height:88vh}.aca
 .design-symbol,.category-card:hover .design-symbol svg{color:#f3f6fa}.design-symbol svg{filter:drop-shadow(0 1px 0 #ffffff) drop-shadow(0 3px 4px #637b9955);width:120px;height:120px}@media(max-width:650px){.design-symbol svg{width:100px;height:100px}}
 
 .cv-actions { display:flex; flex-wrap:wrap; gap:24px; }
+
+.hero-contact { display:flex; align-items:center; gap:14px; margin-top:19px; }
+.hero-entering .hero-contact { --hero-delay:3450ms; }
+.hero-contact-link { position:relative; display:grid; place-items:center; width:40px; height:40px; color:#62758f; border-radius:50%; transition:color .2s,background .2s; }
+.hero-contact-link svg { width:23px; height:23px; }
+.hero-contact-link:hover,.hero-contact-link:focus-visible { color:#243e5b; background:#ffffff80; }
+.hero-contact-link:focus-visible { outline:2px solid #62758f; outline-offset:3px; }
+.hero-contact-tooltip { position:absolute; left:0; top:calc(100% + 6px); z-index:5; width:max-content; max-width:calc(100vw - 60px); padding:7px 10px; border:1px solid #c5d1df; border-radius:8px; background:#f5f8fc; color:#354d68; font-size:12px; line-height:1.5; opacity:0; visibility:hidden; pointer-events:none; transition:opacity .2s; }
+.hero-contact-link:hover .hero-contact-tooltip,.hero-contact-link:focus-visible .hero-contact-tooltip { opacity:1; visibility:visible; }

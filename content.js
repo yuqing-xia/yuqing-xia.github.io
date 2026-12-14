@@ -1,7 +1,7 @@
 /* All visitor-facing copy lives here. Keep both language objects in sync. */
 window.PORTFOLIO = {
   en: {
-    viewDetails:'View details', detailHeading:'ACADEMIC PROFILE', detailSource:'Based on the personal CV and author-provided updates.',
+    contactEmail:'Email Yuqing Xia: xiayq2025@lzu.edu.cn', contactCV:'View academic CV (PDF)', viewDetails:'View details', detailHeading:'ACADEMIC PROFILE', detailSource:'Based on the personal CV and author-provided updates.',
     visual:'Visual Communication Design', visualDesc:'Graphic design, branding & packaging, illustration and IP.', environment:'Environmental Design', environmentDesc:'Landscape, spatial design and the experience of place.',
     viewIP:'Explore IP works · CN / EN',
     viewPapers:'View papers & manuscripts',
@@ -23,7 +23,7 @@ window.PORTFOLIO = {
     footerText:'Design, technology & human interaction.', pauseMotion:'Pause motion', resumeMotion:'Resume motion', systemMotion:'Reduced motion', systemMotionHint:'Your system prefers reduced motion. Motion stays disabled.', replay:'Replay intro', backTop:'Back to top', version:'Homepage V1.0', switched:'Language changed to English.', langLabel:'切换到中文', motionPaused:'Motion paused.', motionResumed:'Motion resumed.', introSkipped:'Introduction skipped.',
   },
   zh: {
-    viewDetails:'查看详情', detailHeading:'学术档案', detailSource:'根据个人履历与本人补充整理。',
+    contactEmail:'联系邮箱：xiayq2025@lzu.edu.cn', contactCV:'查看学术简历（PDF）', viewDetails:'查看详情', detailHeading:'学术档案', detailSource:'根据个人履历与本人补充整理。',
     visual:'视觉传达设计', visualDesc:'平面设计、品牌与包装、插画与 IP。', environment:'环境设计', environmentDesc:'景观设计、空间设计与场所体验。',
     viewIP:'查看 IP 作品 · 中 / EN',
     viewPapers:'查看论文与研究稿件',
