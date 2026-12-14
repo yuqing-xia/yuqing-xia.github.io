@@ -1427,3 +1427,5 @@ dialog.academic-detail{width:min(900px,94vw);max-width:94vw;max-height:88vh}.aca
 .design-symbol{display:grid;place-items:center;width:100%;height:165px;margin:0 auto 22px;color:#647e9b;pointer-events:none}.design-symbol svg{width:126px;height:126px;filter:drop-shadow(0 1px 0 #fff);transition:transform .5s,color .5s}.category-card:hover .design-symbol svg{transform:translateY(-4px);color:#3e5a79}@media(max-width:650px){.design-symbol{height:110px;margin-bottom:16px}.design-symbol svg{width:100px;height:100px}}@media(prefers-reduced-motion:reduce){.design-symbol svg{transition:none}.category-card:hover .design-symbol svg{transform:none}}
 
 .design-symbol,.category-card:hover .design-symbol svg{color:#f3f6fa}.design-symbol svg{filter:drop-shadow(0 1px 0 #ffffff) drop-shadow(0 3px 4px #637b9955);width:120px;height:120px}@media(max-width:650px){.design-symbol svg{width:100px;height:100px}}
+
+.cv-actions { display:flex; flex-wrap:wrap; gap:24px; }
