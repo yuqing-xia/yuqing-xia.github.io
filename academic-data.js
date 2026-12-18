@@ -71,13 +71,13 @@ window.ACADEMIC_DETAILS = {
     {
       "zh": {
         "title": "ReFormGrid：可贴合、可重构曲面交互界面",
-        "meta": "浙江大学国际设计研究院 × MIT｜第四作者｜ACM CHI 2027 大修中",
+        "meta": "浙江大学国际设计研究院 × MIT｜第四作者｜ACM CHI 2027 Full Paper 已录用",
         "body": "结合双材料打印与热成型，探索可贴合、可重构曲面交互界面。参与文献梳理、设计迭代与论文图表整理。投稿编号 6620。",
         "period": "2026.07—至今"
       },
       "en": {
         "title": "ReFormGrid: Conformable, Reconfigurable Interfaces",
-        "meta": "Zhejiang University International Design Institute × MIT · Fourth author · ACM CHI 2027 major revision",
+        "meta": "Zhejiang University International Design Institute × MIT · Fourth author · ACM CHI 2027 Full Paper accepted",
         "body": "Combines dual-material printing and thermoforming for conformable, reconfigurable interfaces. Contributed to literature review, design iterations and paper figures. Submission 6620.",
         "period": "Jul 2026–present"
       }
