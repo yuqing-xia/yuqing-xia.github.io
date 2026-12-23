@@ -1,0 +1,7 @@
+
+.w9{pointer-events:none;object-fit:contain}
+#pet .w9{width:133%;height:115%;position:absolute;left:-16.5%;top:-7.5%}
+#guide8 .w9{width:49px;height:37px}
+#mentor8 .w9{width:127%;margin-left:-18%;display:block}
+.host-avatar .w9{width:120%;height:100%}
+@media(max-width:550px){#pet .w9{width:116%;left:-8%}#mentor8 .w9{width:108%;margin-left:-6%}}

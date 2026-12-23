@@ -1,0 +1,42 @@
+
+body{background:#073334;--muted:#cbc1a5;--gold2:#ffdf9d}
+#sky,#dust,#intro{position:fixed;inset:0;overflow:hidden}
+#sky{background:center/cover url(<%media1.png%>);z-index:-2}
+#dust{pointer-events:none;z-index:-1}
+#dust i{position:absolute;background:#ffdea1;border-radius:50%;box-shadow:0 0 7px 2px #ffcc7277;animation:drift 7s infinite alternate ease-in-out}
+@keyframes drift{from{opacity:.18}to{opacity:1;transform:translate(20px,-56px)}}
+#intro{text-align:center;isolation:isolate}
+#intro h1{font:bold clamp(29px,6.4vh,76px) KaiTi,STKaiti,serif;color:#ffe2a2;letter-spacing:.16em;text-shadow:0 3px 15px #092426;margin:5vh 0 0;padding-left:.16em}
+#intro h1:after{content:'✦';display:block;font:16px serif;color:#ffcf79;margin-top:6px}
+#skip,#voice,#pet{background:none;border:0;color:inherit}
+#skip{position:absolute;right:2%;top:3%;font-size:14px;padding:9px 16px;background:#092328a8;border:1px solid #ffd39b77;border-radius:32px}
+#orbit{position:absolute;width:min(49vh,85vw);aspect-ratio:1;left:50%;top:41%;translate:-50% -50%;animation:arrive 2.55s both}
+@keyframes arrive{0%{transform:translate(-76vw,15vh) rotate(-36deg) scale(.45)}27%{transform:translate(-18vw,-13vh) rotate(12deg) scale(.78)}48%{transform:translate(19vw,4vh) rotate(185deg) scale(.89)}68%{transform:translate(0,10vh) rotate(345deg)}80%{transform:translateY(-3vh) rotate(370deg)}90%{transform:translateY(1vh) rotate(353deg)}100%{transform:rotate(360deg)}}
+#pet{display:block;width:100%;height:100%;position:relative;animation:hovering 3s infinite ease-in-out;filter:drop-shadow(0 6px 24px #69edff55)}
+@keyframes hovering{50%{transform:translateY(-1.3vh) rotate(4deg)}}
+.wave{transform-origin:100px 200px;animation:wave .55s ease infinite alternate}
+@keyframes wave{to{transform:rotate(-21deg)}}
+.blink{animation:blink 3.4s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.06)}}
+#talk{position:absolute;top:65%;left:50%;translate:-50% 0;width:min(510px,91vw);padding:19px 26px 15px;background:linear-gradient(120deg,#fff3d6,#ffe1aa);border-radius:24px;color:#482818;border:2px solid #ffe4a2;box-shadow:0 10px 40px #28100255,inset 0 0 0 4px #fff3d6,inset 0 0 0 5px #c48b50;animation:reveal .38s 2.55s both;}
+#talk:before{content:'';position:absolute;top:-9px;left:49%;width:19px;height:19px;background:#ffebc1;transform:rotate(45deg)}
+#talk b{position:absolute;left:24px;top:-14px;color:#fff1c4;background:#a33f26;padding:5px 17px;font: bold 15px KaiTi,serif;border-radius:25px;border:1px solid #ffd890}
+#talk p{font: bold clamp(16px,2.3vh,20px)/1.6 KaiTi,serif;text-align:left;margin:7px 0 12px;text-wrap:pretty}
+#advance{transition:background-color .2s}#talk div{display:flex;justify-content:space-between}
+#voice{font-size:14px;color:#81492d}
+@keyframes reveal{from{opacity:0;transform:translateY(10px);visibility:hidden}to{opacity:1;visibility:visible}}
+#app,header,.hero,#rules,footer,.section-head p,#replayIntroBtn,.section-head .step:first-child,.header-note{display:none}
+body.playing #app{display:block}body.playing #intro{display:none}body.playing #sky{filter:brightness(.63)}
+.wrap{max-width:1080px;padding-top:2vh}
+.hostbar,.section,.instrument,.camera-control{background:#06282bea;backdrop-filter:blur(10px);border-color:#ebc58166}
+.hostbar,.section,.progress{margin:0 0 13px}
+.section{padding:20px}.hostbar{padding:8px 16px}.instrument{min-height:120px;text-align:center;padding:12px}
+.instrument:hover,.instrument.selected{background:linear-gradient(145deg,#195c56,#10403f);border-color:#ffce7e}
+.instrument.selected:after{content:'✓';position:absolute;left:13px;top:10px;color:#ffd586}
+.instrument .glyph{font:36px KaiTi,serif;color:#ffdd97}.instrument .tag{font-size:11px}
+.btn.primary{background:linear-gradient(#c05532,#95371e);color:#fff3ce;border:1px solid #ffba74;padding:10px 24px}
+.btn.primary:hover{background:#be4a28}.btn:disabled{opacity:.5}
+@media(max-width:650px){#intro h1{margin-top:10vh}#skip{top:1vh}#talk{padding:16px 18px;top:62%}.host-actions{width:auto}.hostbar{flex-wrap:nowrap;gap:8px}.host-avatar{display:none}.section{padding:12px}.instrument .tag{position:static;display:inline-block}.instrument small{display:none}.instrument-grid{gap:6px}.section-head h2{font-size:19px}.instrument{min-height:94px;padding:7px}.instrument .glyph{font-size:26px;margin:0}}
+@media(max-height:570px) and (orientation:landscape){#orbit{left:28%;top:55%;width:60vh}#talk{top:52%;translate:-50% -44%;left:68%;width:54vw}}
+@media(prefers-reduced-motion:reduce){#intro *,#dust i{animation:none!important}}
+@media print{#sky,#intro,#dust{display:none}}

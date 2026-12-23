@@ -1,0 +1,33 @@
+
+body.choosing #sky{filter:none}
+.choosing .hostbar,.choosing .progress{display:none}
+.choosing #app{max-width:none;padding:0}
+#select{height:100vh;height:100dvh;min-height:440px;display:grid;grid-template-rows:auto 1fr auto;align-items:center;margin:0;padding:3.8vh 0 4vh;box-shadow:none;border:none;border-radius:0;backdrop-filter:none;background:radial-gradient(ellipse at 50% 45%,#04232955,#03202442 60%,transparent),linear-gradient(transparent 56%,#071e23a8 89%,#041e23e0);text-align:center}
+#select .section-head{display:block;margin:0;text-shadow:0 2px 7px #052027}
+#select h2{font:bold clamp(26px,4.8vh,54px) KaiTi,STKaiti,serif;letter-spacing:.14em;padding-left:.14em;color:#ffe6ac}
+#select h2:before,#select h2:after{content:'✦';font-size:.45em;vertical-align:middle;color:#edbc74;margin:0 1.2em}
+#hint5{font-size:clamp(13px,1.85vh,18px);letter-spacing:.12em;color:#fff0cc;margin-top:1vh}
+#instrumentGrid{position:relative;display:block;width:min(88vw,139vh,1480px);height:100%;margin:auto;isolation:isolate}
+#instrumentGrid .instrument{position:absolute;top:var(--y);left:var(--x);width:min(22%,var(--size));min-height:0;translate:-50% -50%;padding:0;display:block;border:0;background:none;box-shadow:none;backdrop-filter:none;transform:none;animation:appear5 .55s both;animation-delay:var(--delay);touch-action:manipulation}
+#instrumentGrid .instrument:after,#instrumentGrid small,#instrumentGrid .tag{display:none}
+#instrumentGrid .glyph{margin:0 auto;display:block;width:100%;aspect-ratio:1;position:relative;filter:drop-shadow(0 9px 8px #03171999) drop-shadow(0 0 10px #ffd78044);animation:float5 3.6s ease-in-out infinite alternate;animation-delay:calc(-10 * var(--delay));transition:scale .25s,filter .3s;}.sprite6:before,#instrumentGrid .glyph:before{content:"";position:absolute;inset:0;background-image:url(<%media2.png%>);background-position:var(--col) var(--row);background-size:300% 200%;background-repeat:no-repeat;clip-path:inset(0 .7%)}
+#instrumentGrid b{margin:7px auto 0;font:bold clamp(17px,2.55vh,28px) KaiTi,STKaiti,serif;color:#fff1cd;letter-spacing:.11em;text-shadow:0 2px 4px #051112,0 0 9px #041c20,0 0 15px #001418;white-space:nowrap}
+#instrumentGrid button:is(:hover,:focus-visible) .glyph{scale:1.09;filter:drop-shadow(0 0 12px #ffe1a489)}
+#instrumentGrid button.selected .glyph{filter:drop-shadow(0 0 4px #ffedab) drop-shadow(0 0 17px #ffb938bc)}
+#instrumentGrid button.selected b{color:#ffe08a}
+#instrumentGrid button.selected b:before{content:'✓';font:bold .72em Arial;background:#ffdf8e;color:#583619;display:inline-grid;place-items:center;width:1.4em;height:1.4em;border-radius:50%;margin-right:5px;text-shadow:none;letter-spacing:0;vertical-align:middle}
+#select .select-footer{display:flex;justify-content:center;align-items:center;gap:26px;flex-wrap:nowrap;margin:0}
+#selectedCount{display:block;color:#ffe7b1;letter-spacing:.1em;font:18px KaiTi,serif;text-shadow:0 1px 5px black;white-space:nowrap}
+#toPlayBtn{font-size:16px;letter-spacing:.09em}
+#toPlayBtn:disabled{opacity:1;background:#182f2dbc;color:#d4c7a8;border-color:#d2b58388}
+@keyframes appear5{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes float5{from{transform:translateY(-3px)}to{transform:translateY(4px)}}
+@media(max-aspect-ratio: 9/10){
+#instrumentGrid{width:min(93vw,87vh)}
+#instrumentGrid .instrument{left:var(--px);top:var(--py);width:min(35%,18vh)}
+#select h2{font-size:min(6vw,4.6vh)}
+#instrumentGrid b{font-size:clamp(16px,2.2vh,23px)}
+#hint5{font-size:min(3.3vw,1.9vh)}
+}
+@media(max-height:580px){#instrumentGrid .instrument{width:min(19%,19vh)}#instrumentGrid b{margin-top:1px;font-size:15px}#select{padding:2vh 0;min-height:355px}#select h2{font-size:21px}#toPlayBtn{padding:6px 16px}}
+@media(prefers-reduced-motion:reduce){#instrumentGrid .instrument,#instrumentGrid .glyph{animation:none}}
