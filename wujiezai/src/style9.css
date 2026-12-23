@@ -1,0 +1,24 @@
+
+#play #guide8{display:flex;align-items:center;gap:5px;padding:4px 16px 4px 6px;background:#113e43b5;color:#ffe2a0}
+#guide8 svg{width:36px;height:36px}
+#play.guided #rec6,#play.guided #recordTimer,#play.guided details{display:none}
+#play.guided #solo{width:min(28vh,48vw)}
+#mentor8{position:absolute;width:52%;right:104%;bottom:7%;filter:drop-shadow(0 0 13px #85ffff44)}
+#mentor8 svg{width:100%;display:block}
+#play:not(.guided) #mentor8{display:none}
+#play.guided #trackHint{font:bold clamp(16px,2.5vh,24px) KaiTi,serif;color:#fff1bc}
+#phrase8{display:flex;align-items:center;justify-content:center;gap:min(1.3vw,18px);margin:0 0 2vh}
+#phrase8 span{position:relative;display:grid;place-items:center;width:clamp(29px,min(9vw,6vh),60px);aspect-ratio:1;border-radius:50%;border:1px solid #ffeeaf80;background:#032b32b5;color:#fff1d0;font:bold clamp(15px,2.5vh,25px) Georgia}
+#phrase8 span:nth-child(5){margin-left:2vw}
+#phrase8 span.current{background:#ffe1a1;color:#3b2412;box-shadow:0 0 22px #ffc14c99;text-shadow:none;transform:translateY(-4px)}
+#phrase8 span.right{background:#166556;color:#b2ffe0;border-color:#a8ffdf}
+#phrase8 span.wrong{background:#743c2e;color:#ffe4c4}
+#phrase8 span.right:after,#phrase8 span.wrong:after{content:'✓';position:absolute;right:-5px;top:-6px;font:14px Arial;background:#14564a;color:white;border-radius:50%;width:17px;height:17px}
+#phrase8 span.wrong:after{content:'×';background:#a4492c}
+#play .pad.cue8{background:#a74c25;box-shadow:0 0 22px #ffa644b0,inset 0 0 0 4px #81391c,inset 0 0 0 5px #ffe3ae;color:#fff}
+#status8{height:1.6em;font-size:15px;letter-spacing:.06em;color:#fff0c9;margin:1.4vh 0}
+#actions8{display:flex;gap:10px;justify-content:center;align-items:center}
+#actions8 button{border-color:#ffe6ac99;padding:9px 17px}
+#exit8{background:none;border:0;color:#ffe9be}
+@media(max-width:520px){#rec6{gap:7px}#play #rec6 button{padding:8px 12px;font-size:14px}#play #rec6 #guide8{padding:0 10px 0 4px}#actions8 button{font-size:14px;padding:9px}#mentor8{right:99%;width:46%}#play.guided #trackHint{letter-spacing:0}}
+@media(max-height:610px){#play.guided #trackList{display:none}#play.guided #solo{width:20vh}#play.guided h2{font-size:21px}#play.guided #trackHint{margin:5px 0}#status8{margin:3px 0}}

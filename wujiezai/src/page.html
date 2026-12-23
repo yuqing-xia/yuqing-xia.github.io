@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>无界仔 · 敦煌天乐团 V12</title>
+<style><%style4.css%></style>
+<meta name="wujiezai-avatar" content="<%media0.webp%>"><style><%style5.css%></style><style><%style6.css%></style>
+<style><%style7.css%></style>
+<style><%style8.css%></style>
+<style><%style9.css%></style>
+<style><%style10.css%></style><style><%layout.css%></style><style><%dance.css%></style></head>
+<body><div id="sky"></div><div id="dust"></div>
+<main id="intro">
+<h1>敦煌天乐团</h1>
+<button id="skip">跳过引导　›</button>
+<div id="orbit"><button id="pet" aria-label="和无界仔打招呼"><img class="w9" alt="" draggable="false"></button></div>
+<div id="talk"><b>无 界 仔</b><p id="line" aria-live="polite">嗨，我是无界仔！一起唤醒壁画里的乐器吧。</p><div><button id="voice" aria-label="朗读对话">▷ 听我说</button><button class="btn primary" id="advance">怎么玩　→</button></div></div>
+</main>
+<div class="wrap" id="app">
+<nav id="chapters10" aria-label="创作进度">
+<button id="back10" aria-label="返回上一步">返回</button>
+<div id="path10"><button>选乐器</button><i></i><button>录制</button><i></i><button>编曲</button><i></i><button>听成曲</button></div>
+<div id="tools10"><button id="reset10" aria-label="重新开始">重新开始</button><button id="screen10" aria-label="进入全屏" title="进入全屏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button></div></nav>
+<dialog class="modal10" id="confirm10"><h3>重新开始演奏？</h3><p>本轮录音会清空。想保留成曲，请先下载音乐。</p><button id="keep10" class="btn" autofocus>保留作品</button><button id="start10" class="btn primary">重新开始</button></dialog>
+<dialog class="modal10" id="editTrack10"><h3 id="trackTitle10">编辑音轨</h3><p>录好并保存后，才会替换上一遍。</p><div><button id="redo10" class="btn primary">自由重录</button><button id="rhythm10" class="btn">跟拍练习</button></div><div><button id="quitEdit10" class="btn" autofocus>返回</button><button id="trash10">删除这一轨</button></div></dialog><dialog class="modal10" id="erase10"><h3 id="deleteText10"></h3><p>其他乐器的录音会保留。</p><button id="keepTrack10" class="btn" autofocus>取消</button><button id="remove10" class="btn primary">删除这一轨</button></dialog>
+<header>
+  <div class="brand"><div class="seal">乐</div><div><b>无界仔 · 敦煌天乐团</b><small>WUJIEZAI · DUNHUANG CELESTIAL ORCHESTRA</small></div></div>
+  <div class="header-note">单台笔记本体验 · 桌面级交互原型<br>无需外接大屏 / 现场打印由工作人员操作</div>
+</header>
+
+<button hidden id="beginBtn"></button>
+
+<div class="hostbar" aria-live="polite">
+  <div class="host-avatar ip-host host-3d-avatar"><img class="w9" alt="" draggable="false"></div>
+  <div class="host-copy"><div class="host-label">无 界 仔</div><div class="host-text" id="hostText">嗨！我是无界仔，今天由我担任天乐团主持人。接下来，我会带你认识敦煌乐器、介绍玩法，并陪你完成一场专属音乐会。</div></div>
+  <div class="host-actions"><button class="btn" id="speakBtn">▶ 听我说</button><button class="btn ghost" id="replayIntroBtn">重听开场</button></div>
+</div>
+
+<div class="progress" aria-label="体验进度"><span class="active" id="p1"></span><span id="p2"></span><span id="p3"></span><span id="p4"></span></div>
+
+<section class="section" id="rules">
+  <div class="section-head"><div><div class="step">01 / WELCOME</div><h2>先听无界仔介绍玩法</h2><p>一台笔记本即可完成体验；现场无需大屏或额外控制台。</p></div></div>
+  <div class="rule-grid">
+    <div class="rule"><b>① 组建你的乐团</b><p>从六种敦煌乐器中选择 3–6 件。建议至少包含弹拨、吹奏、击打中的两类，让乐团音色更丰富。</p></div>
+    <div class="rule"><b>② 模拟演奏并录音</b><p>跟随屏幕提示做动作。可用鼠标 / 键盘触发音符，也可开启笔记本摄像头尝试手势演奏。</p></div>
+    <div class="rule"><b>③ 合成并带走作品</b><p>系统将你的演奏事件与生成式伴奏融合，导出音乐文件。打开纪念卡即可生成专属二维码，扫码聆听你的合奏。</p></div>
+  </div>
+  <div class="select-footer"><span>无界仔：准备好了吗？先挑选今天的乐器伙伴吧！</span><button class="btn primary" id="toSelectBtn">开始选乐器 →</button></div>
+</section>
+
+<section class="section hidden" id="select">
+  <div class="section-head"><h2>组建你的天乐团</h2><div id="hint5">点一下试听，再点取消。选 3 至 6 件乐器</div></div>
+  <div class="instrument-grid" id="instrumentGrid">
+    <button class="instrument" aria-pressed="false" style="--x:14%;--y:49%;--size:29vh;--px:25%;--py:19%;--col:0%;--row:0%;--delay:0s" data-id="pipa"><span class="tag">弹拨</span><span class="glyph" aria-hidden="true"></span><b>曲项琵琶</b><small>拨弦 · 清脆灵动</small></button>
+    <button class="instrument" aria-pressed="false" style="--x:37%;--y:24%;--size:26vh;--px:71%;--py:15%;--col:50%;--row:0%;--delay:0.07s" data-id="konghou"><span class="tag">弹拨</span><span class="glyph" aria-hidden="true"></span><b>竖箜篌</b><small>双手拨弦 · 空灵悠扬</small></button>
+    <button class="instrument" aria-pressed="false" style="--x:62%;--y:29%;--size:25vh;--px:73%;--py:52%;--col:100%;--row:0%;--delay:0.14s" data-id="flute"><span class="tag">吹奏</span><span class="glyph" aria-hidden="true"></span><b>横笛</b><small>持笛与按孔 · 清亮绵长</small></button>
+    <button class="instrument" aria-pressed="false" style="--x:36%;--y:74%;--size:23vh;--px:26%;--py:48%;--col:0%;--row:100%;--delay:0.21000000000000002s" data-id="bili"><span class="tag">吹奏</span><span class="glyph" aria-hidden="true"></span><b>筚篥</b><small>持管吹奏 · 明亮穿透</small></button>
+    <button class="instrument" aria-pressed="false" style="--x:61%;--y:75%;--size:25vh;--px:29%;--py:80%;--col:50%;--row:100%;--delay:0.28s" data-id="drum"><span class="tag">击打</span><span class="glyph" aria-hidden="true"></span><b>腰鼓</b><small>交替击打 · 稳定节奏</small></button>
+    <button class="instrument" aria-pressed="false" style="--x:83%;--y:47%;--size:26vh;--px:75%;--py:84%;--col:100%;--row:100%;--delay:0.35000000000000003s" data-id="fangxiang"><span class="tag">击打</span><span class="glyph" aria-hidden="true"></span><b>方响</b><small>敲击音位 · 清澈金属音</small></button>
+  </div>
+  <div class="select-footer"><span id="selectedCount" aria-live="polite">已选 0 / 6</span><button class="btn primary" id="toPlayBtn" disabled>开始演奏 →</button></div>
+</section>
+
+<section class="section hidden" id="play">
+<details><summary>◎ 手势演奏</summary><div class="camera-control" id="cameraControl">
+        <div class="camera-copy"><b>笔记本摄像头手势演奏</b><small id="cameraStatus">需联网加载手势识别组件，画面在本机处理。也可以直接按 A、S、D。</small></div>
+        <div class="camera-actions"><button class="btn" id="cameraBtn">◎ 开启摄像头</button><button class="btn ghost" id="cameraStopBtn" disabled>关闭</button></div>
+        <video id="handVideo" autoplay muted playsinline></video>
+      </div>
+      </details>
+<div id="trackList"></div><h2 id="activeInstrumentName"></h2>
+<div id="stage6"><div id="mentor8"><img class="w9" alt="" draggable="false"></div><button id="solo"><span class="sprite6" id="hero6"></span></button></div>
+<div id="trackHint"></div>
+<div id="phrase8" hidden></div><div id="padGrid"><button class="pad" data-note="0"><strong>A</strong><small></small></button><button class="pad" data-note="1"><strong>S</strong><small></small></button><button class="pad" data-note="2"><strong>D</strong><small></small></button></div>
+<div id="recordTimer"></div><div id="session8" hidden>
+<div id="status8" role="status"></div><div id="actions8">
+<button id="exit8">退出跟拍</button>
+<button id="repeat8" class="btn">再听一次</button>
+<button id="go8" class="btn primary">开始跟拍</button>
+</div></div>
+<div id="rec6"><button id="cancel10" hidden>取消录制</button><button class="btn" id="guide8"><img class="w9" alt="" draggable="false">跟拍练习</button><button class="btn" id="recordBtn"></button><button class="btn primary" id="stopBtn">■　保存这一轨</button><button id="again6" class="btn">▷ 回听</button><button id="edit10" hidden>编辑　···</button><button id="delete10" hidden>删除</button><button class="btn primary" id="nextTrackBtn"></button></div></section>
+<section class="section hidden" id="mix"><h2>编排你的乐曲</h2><div id="band"></div><div id="options10"><span>方式</span><div id="feel10" role="group" aria-label="编曲方式"></div><span>氛围</span><div id="mood10" role="group" aria-label="伴奏氛围"></div><span>速度</span><div id="bpm10" role="group" aria-label="伴奏速度"></div></div><div class="fields6"><select id="feel"><option value="arrange">自动合奏</option><option value="free">原节奏</option></select><label for="mood">音乐氛围<select class="field" id="mood"><option value="ethereal">飘逸 · 空灵悠扬</option><option value="joy">欢快 · 轻盈活泼</option><option value="solemn">庄严 · 沉稳宏大</option><option value="mystery">神秘 · 幽远朦胧</option></select></label><label for="bpm">节拍速度<select class="field" id="bpm"><option value="82">82 BPM · 舒缓</option><option value="96" selected>96 BPM · 中速</option><option value="112">112 BPM · 明快</option></select></label></div>
+<div class="act7"><button class="btn" id="hear12">▷　试听合奏</button><button class="btn primary" id="composeBtn">✦　生成合奏</button></div><button hidden id="previewBtn"></button><button hidden id="downloadBtn"></button><div id="mixStatus">本地生成伴奏，保留你的演奏节奏</div></section>
+<section class="section hidden" id="finish">
+<audio id="player" preload="auto"></audio>
+<div id="take7">
+<nav><button id="remix7">‹　重新编曲</button><span>敦 煌 天 乐 团</span><button id="restartBtn">重新开始　↻</button></nav>
+<h2><input id="title7" aria-label="修改曲名" maxlength="14" value="月下飞天"><button id="edit7" aria-label="编辑曲名">✎</button></h2>
+<p id="meta7"></p>
+<div id="orchestra7"></div>
+<div id="transport7">
+<button id="listen7" aria-label="播放合奏">▶</button><span id="now7">0:00</span>
+<div id="rail7"><canvas id="wave7" width="1400" height="120"></canvas><input id="seek7" type="range" min="0" step=".01" value="0" aria-label="播放位置"></div>
+<span id="end7"></span><button id="loop7" aria-label="循环播放" aria-pressed="false">↻</button>
+</div>
+<div class="act7"><button class="btn" id="downloadAgainBtn">↓　下载音乐</button><button class="btn primary" id="open7">✦　制作纪念卡</button></div>
+</div>
+<dialog id="studio7">
+<button id="close7" aria-label="关闭纪念卡">×</button>
+<canvas id="printCard" width="1800" height="1050" aria-label="音乐纪念卡预览"></canvas>
+<details id="qr7"><summary>自定义听歌链接（可选）</summary>
+<p>常规演奏会自动生成二维码。也可以粘贴已上传的 WAV 分享链接。</p>
+<div class="act7"><input class="field" id="musicUrl" type="url" placeholder="https://" aria-label="音乐链接"><button class="btn" id="makeQrBtn">添加二维码</button></div>
+<div id="qrStatus" role="status"></div></details>
+<div class="act7"><button class="btn" id="printBtn">打印</button><button class="btn primary" id="png7">保存图片</button></div>
+</dialog>
+<div hidden><span id="resultTitle"></span><span id="resultMeta"></span><span id="cardName"></span><span id="cardDetail"></span><div id="qrBox"></div><div id="cardQr"></div></div>
+</section>
+<footer><span>WUJIEZAI · DUNHUANG CELESTIAL ORCHESTRA</span><span>文化图像与乐器形制需在正式展出前依据可靠资料校核 · Prototype V3 · Procedural 3D Mascot + Gesture Preview</span></footer>
+</div>
+<div class="toast" id="toast"></div>
+<script><%qr.js%></script>
+<script><%music.js%></script>
+
+<script><%camera.js%></script>
+
+
+<script><%character.js%></script></body></html>

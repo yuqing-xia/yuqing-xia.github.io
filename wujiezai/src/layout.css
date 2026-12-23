@@ -1,0 +1,118 @@
+[hidden]{display:none!important}
+:root{--top10:clamp(54px,8.7vh,86px);--sand10:#ffdfa3}
+#intro h1{margin-top:6vh;font-size:clamp(35px,7.2vh,86px);letter-spacing:.18em}
+#intro h1:after{content:'◆　　✦　　◆';font-size:11px;letter-spacing:.1em}
+#talk{top:65%;width:min(460px,91vw);padding:18px 25px 15px}
+#talk p{font:600 clamp(16px,2.35vh,21px)/1.55 KaiTi,serif;margin:6px 0 12px}
+#talk #voice{font-size:14px}
+#app button:focus-visible,#intro button:focus-visible,summary:focus-visible{outline:2px solid #ffde85;outline-offset:5px}
+#app section:focus{outline:0}
+#app .primary,#intro .primary{background:linear-gradient(#c96037,#a03820);color:#fff2cc;box-shadow:0 4px 18px #3015044d,inset 0 0 0 3px #a74325,inset 0 0 0 4px #ffcb8566;letter-spacing:.08em;padding:12px 29px;border:1px solid #f9bd73;font-weight:600}
+#app .primary:hover,#intro .primary:hover{filter:brightness(1.14)}
+#app #toPlayBtn:disabled{background:#062328a6;border:1px solid #efcfa06e;box-shadow:none;color:#e1cfaa}
+#chapters10{display:flex;position:absolute;top:0;left:0;width:100%;height:var(--top10);padding:0 3.2vw;align-items:center;justify-content:space-between;z-index:6;background:linear-gradient(#001a22a3,transparent);pointer-events:none}
+#chapters10 button,#cancel10,#delete10{color:#fff1cc;background:none;border:0;font-size:14px;text-shadow:0 1px 6px #001014;display:flex;align-items:center;gap:6px;padding:8px;pointer-events:auto}
+#chapters10 #back10:before{content:'‹';font:24px Georgia}
+#chapters10 svg{width:19px;height:19px}
+#path10{position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:clamp(4px,1vw,20px);white-space:nowrap}
+#path10 button{font-size:clamp(13px,1.02vw,18px);letter-spacing:.13em;gap:8px}
+#path10 button:before{content:'';height:6px;width:6px;border:1px solid currentColor;transform:rotate(45deg)}
+#path10 i{height:1px;width:clamp(18px,3.2vw,70px);background:linear-gradient(to right,#ffe5ab50,#ffe5ab98,#ffe5ab50)}
+#path10 button:disabled{opacity:.63;cursor:default}
+#path10 button[aria-current]{opacity:1;color:#ffdf94;font-weight:bold}
+#path10 button[aria-current]:before{background:#ffde93;box-shadow:0 0 9px #ffe4ae}
+#path10 button.past:before{content:'✓';border:0;transform:none;width:auto;height:auto;color:#94e4cb}
+#path10 button:not(:disabled):hover,#chapters10 button:hover{color:#ffce72}
+#tools10{margin-left:auto;display:flex;gap:12px}
+#select{padding:calc(var(--top10) + 1vh) 0 5vh;background:linear-gradient(#001e2b46,transparent 45%,#03202beb),radial-gradient(ellipse,#003e3f11,#06262d40)}
+#select h2,#play h2,#mix h2{font:700 clamp(26px,4.65vh,54px) KaiTi,serif;letter-spacing:.11em;color:#ffe6ac}
+#select h2:before,#select h2:after{display:none}
+#select #hint5{color:#f7e5c8;font-size:clamp(13px,1.9vh,18px);letter-spacing:.06em}
+#select #instrumentGrid{width:min(85vw,131vh,1490px)}
+#instrumentGrid .instrument{width:min(21%,calc(var(--size)*.91))}
+#instrumentGrid .instrument.selected b{color:#fff0b1}
+#instrumentGrid .instrument.selected b:before{background:#ffdf87}
+#select .select-footer{gap:22px}
+#app #play,#app #mix,#take7{padding-top:var(--top10)}
+#play #stage6{margin:1.6vh 0}
+#play:not(.guided) #solo{width:min(34vh,63vw)}
+#play #trackList{gap:min(1.9vw,25px);margin-bottom:1vh}
+#trackList>button{padding:0;border:0;background:none;position:relative;width:min(6.8vh,10vw);opacity:.68;filter:drop-shadow(0 3px 5px #00202d);transition:.2s}
+#trackList>button.active,#trackList>button:hover{opacity:1;transform:scale(1.13)}
+#trackList>button.active:before{content:'';position:absolute;inset:-12%;background:radial-gradient(#ffcd7366,transparent 70%)}
+#trackList>button.ready:after{content:'✓';position:absolute;right:-5px;bottom:-1px;border-radius:50%;width:16px;height:16px;font:bold 13px Arial;color:#154133;background:#a7ebcb}
+#trackList button:disabled{cursor:default}
+#play #recordTimer{color:#fce0a5;font:14px/1.3 system-ui}
+#play.recording #recordTimer{color:#ffb29f}
+#play #rec6{margin-top:1.4vh}
+#play #guide8,#play #rec6 button:not(.primary){background:transparent;box-shadow:none;border:0;color:#fff0d3;padding:6px 10px}
+#play #rec6 button:not(.primary):hover{color:#ffc675;text-decoration:underline}
+#play #rec6 #guide8{font-size:14px}
+#rec6 #guide8 .w9{width:41px;height:32px}
+#play #rec6:has(#again6:not([hidden])) #guide8{display:none}
+#play details{top:calc(var(--top10) + 1vh);right:3.5vw}
+#play details summary{font-size:14px}
+#play .camera-control{background:#04272dfc;padding:19px}
+#play #trackHint{font:clamp(14px,2vh,18px)/1.4 system-ui;letter-spacing:.04em}
+#mix .fields6,#take7 nav{display:none}
+#mix #band{margin:4vh 0}
+#mix #band .sprite6{width:min(12vw,18vh)}
+#options10{margin:1vh 0 4vh;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:2.2vh 2vw}
+#options10>span{color:#d9c7a5;font-size:14px;letter-spacing:.15em}
+#options10>div{display:flex;justify-content:space-between;align-items:center;gap:1.2vw}
+#options10 button{border:0;border-bottom:2px solid transparent;background:none;color:#ffefd5;font:600 clamp(17px,2.8vh,27px) KaiTi,serif;padding:7px 15px;letter-spacing:.09em;transition:.25s}
+#options10 button[aria-pressed=true]{border-bottom-color:#fccc81;background:linear-gradient(transparent,#e4ae5421);color:#ffdb86;text-shadow:0 0 15px #ffbc5899}
+#options10 button:hover{color:#ffcc69}
+#options10 button small{display:block;font:12px system-ui;margin-top:3px;letter-spacing:.05em}
+#mixStatus{font-size:13px;color:#e6d8bb}
+#take7 h2{margin:3vh 0 0}
+#finish #listen7{box-shadow:0 0 0 6px #ffdf931b,0 0 0 7px #ffdf9388}
+#app .modal10{padding:29px 30px;text-align:center;border:1px solid #dcb578;background:#062b32;color:#fff1c8;max-width:92vw;border-radius:18px}
+.modal10 h3{font:bold 24px KaiTi,serif;margin:0 0 13px}
+.modal10 p{font-size:14px;margin:0 0 23px}
+.modal10::backdrop{background:#00151bc4;backdrop-filter:blur(6px)}
+.modal10 .btn{margin:4px}
+@media(max-width:740px){
+ #path10{gap:6px}#path10 button{font-size:13px;padding:6px 2px;letter-spacing:0}
+ #path10 i{width:11px}#path10 button:before,#path10 button.past:before{display:none}
+ #path10 button[aria-current]{border-bottom:2px solid #ffdb86}
+ #chapters10 #back10{font-size:0}#chapters10 #back10:before{font-size:30px}
+ #tools10{gap:0}#tools10 #reset10{font-size:0}#tools10 #reset10:after{content:'↻';font-size:23px}
+ #play details{top:calc(var(--top10) + 8px);right:15px}
+ #play details:not([open]) summary{font-size:0}#play details:not([open]) summary:after{content:'手势';font-size:12px}
+ #play #trackList{gap:2vw}#play #trackList>button{width:min(5.5vh,9vw)}
+ #options10 button{padding:6px 8px}#options10>span{font-size:12px}
+ #app .primary,#play #rec6 button{padding:11px 18px}
+ #play #rec6{gap:5px}#play #rec6 button:not(.primary){font-size:13px;padding:6px}
+ #play #rec6 button.primary{font-size:14px;padding:10px 13px}
+ #select #instrumentGrid{width:min(93vw,79vh)}
+ #select .select-footer{gap:15px}
+ #play #trackHint{font-size:13px}
+ #intro h1{margin-top:10vh;font-size:clamp(30px,9vw,48px)}
+ #mix #band .sprite6{width:min(21vw,13vh)}
+}
+@media(max-aspect-ratio:9/10){#instrumentGrid .instrument{width:min(34%,16.7vh)}}
+@media(max-height:600px){:root{--top10:40px}#select{padding-top:42px;padding-bottom:2vh}#play #trackList>button{width:6vh}#play:not(.guided) #solo{width:26vh}#play #rec6{margin-top:3px}#play #recordTimer{margin:4px 0}#play #trackHint{margin:5px 0}#intro h1{margin-top:3vh}#app .primary{padding:9px 16px}#mix #band{margin:2vh 0}#mix #band .sprite6{width:min(12vw,13vh)}#options10{margin-bottom:2vh;gap:6px}#options10 button{padding:4px 10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{#chapters10{display:none!important}}
+
+#play.saved10 #rec6 :is(#recordBtn,#delete10,#guide8){display:none!important}
+#editTrack10 div{display:flex;align-items:center;justify-content:center;gap:10px}
+#editTrack10 div+div{margin-top:18px}
+#editTrack10 #trash10,#editTrack10 #quitEdit10{background:transparent;border:0;color:#eedcbb;font-size:14px;padding:10px}
+#editTrack10 #trash10{color:#ffac91}
+#select .select-footer{position:relative;z-index:1}
+#play.guided #trackList{opacity:.55}
+#app .toast{pointer-events:none}
+#app #mixStatus{min-height:1.5em}
+#play #rec6 #edit10{color:#ebd4b1}
+@media(max-height:560px) and (orientation:landscape){#intro h1{font-size:27px}#intro #talk{top:54%;left:68%;width:54vw}#intro #orbit{top:55%;left:26%;width:52vh}#intro #talk p{font-size:15px}}
+@media(max-width:420px){#tools10 #screen10{display:none}#options10 button{font-size:16px;padding:6px}#options10 button small{font-size:10px}#play #rec6 button:not(.primary){padding:4px}#app #play #rec6 button.primary{padding:10px 13px}#select #hint5{font-size:12px}#intro #talk{top:61%;padding:15px 17px}#intro #talk p{font-size:15px}#play .camera-control{max-height:65vh;overflow:auto}}
+
+#mix #band{margin:3vh 0}
+#mix #band .sprite6{width:min(12vw,15vh)}
+#mix #options10{gap:1.15vh 2vw;margin:1vh 0 3vh}
+#feel10 button{flex:1}
+#mix #options10 button{font-size:clamp(16px,2.5vh,24px)}
+#mix #mixStatus{margin-top:1.4vh}
+@media(max-width:650px){#mix #band .sprite6{width:min(21vw,12vh)}#mix .act7 button{font-size:14px;padding:10px 14px}}
